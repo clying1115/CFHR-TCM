@@ -1,5 +1,5 @@
 # CFHR-TCM
-**A Novel Co-occurrence Feature-Enhanced Method for Traditional Chinese Medicine Herb Recommendation**
+**CFHR-TCM: A Co-occurrence Feature-Enhanced Deep Learning Framework for Personalized Herb Recommendation in Traditional Chinese Medicine**
 
 ## Overview
 This repository contains the implementation of **CFHR-TCM**, a novel model designed to enhance herb recommendation in Traditional Chinese Medicine by leveraging co-occurrence features.
